@@ -1,5 +1,14 @@
 # Welcome to Bluetooth Volume Manager (BVM)
 
+## Need Help?
+
+- Check the [FAQ](https://github.com/d4rken-org/bluemusic/wiki/FAQ) for common questions and pro features
+- See [Device Configuration](https://github.com/d4rken-org/bluemusic/wiki/Devices) for detailed feature explanations
+- Join our [Discord community](https://discord.gg/vHubYPp) for support
+- Report issues on [GitHub](https://github.com/d4rken/bluemusic/issues)
+
+Welcome to better Bluetooth volume management!
+
 ## What is BVM?
 
 Bluetooth Volume Manager (BVM, also known as BlueMusic) is an Android app that gives your device the ability to remember and automatically restore individual volume settings for each of your Bluetooth devices. No more blasting music when you connect to your car stereo or having to manually adjust volumes every time you switch between headphones!
@@ -72,12 +81,3 @@ Once configured, BVM works automatically in the background:
 ### Special Tip: Device Speaker
 
 You can also add your phone's "Device Speaker" as a managed device. This allows you to reset volumes to specific levels after disconnecting Bluetooth devices - useful if you want consistent phone speaker volumes.
-
-## Need Help?
-
-- Check the [FAQ](2-FAQ.md) for common questions and pro features
-- See [Device Configuration](3-Devices.md) for detailed feature explanations
-- Join our [Discord community](https://discord.gg/vHubYPp) for support
-- Report issues on [GitHub](https://github.com/d4rken/bluemusic/issues)
-
-Welcome to better Bluetooth volume management!
