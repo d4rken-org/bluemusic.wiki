@@ -82,7 +82,3 @@ Adjust the timing settings for your device:
 ### Does BVM collect any data?
 
 No. BVM is privacy-focused and doesn't collect, transmit, or sell any user data. It's also open-source so you can verify this yourself.
-
-### Is my device information safe?
-
-Yes. All device configurations are stored locally on your device. Nothing is sent to any servers.
