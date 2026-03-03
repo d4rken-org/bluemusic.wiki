@@ -14,18 +14,19 @@ A Pro version with additional features is available via in-app purchase on Googl
 | Autoplay | ✗ | ✓ |
 | Launch Apps | ✗ | ✓ |
 | Volume Lock | ✗ | ✓ |
-| Rate Limiting | ✗ | ✓ |
+| Volume Rate Limiter | ✗ | ✓ |
+| Connection Alert | ✗ | ✓ |
 | Show Home Screen | ✗ | ✓ |
 
 ### Upgrading to Pro
 
-* Google Play: Buy the in-app purchase or the subscription.
-* GitHub (FOSS Version): Click the "Sponsor" button in the app and become a sponsor (you pick how much).
+* Google Play: Buy the one-time in-app purchase or the yearly subscription. The subscription includes a free 14-day trial.
+* GitHub (FOSS Version): Tap the "Sponsor" button in the app to become a GitHub Sponsor. Sponsoring unlocks all Pro features.
 
 ### Restoring Pro
 
-* Google Play: Use the same Google account as you bought the app on.
-* GitHub (FOSS Version): Press the "Sponsor" button again and then just return to the app.
+* Google Play: Sign in with the same Google account you originally purchased with. BVM will automatically detect your purchase.
+* GitHub (FOSS Version): Open the "Sponsor" button again and return to the app.
 
 ## Common Misconceptions
 
